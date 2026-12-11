@@ -63,4 +63,4 @@ Example repository structure:
 
 See [CONTRIBUTING](CONTRIBUTING.md) to learn how to contribute.
 
-[Stellar Development Foundation]: https://stellar.org
+        [Stellar Development Foundation]: https://stellar.org
